@@ -41,6 +41,18 @@ class Benchmark:
 
 > Most benchmarks return `True` without checking. That's the job.
 
+### [eval-arena](https://github.com/shraiykhaddar/eval-arena) — play it
+
+Open an issue with a model's answer. A sandbox runs the verifiable checks, a rubric judge scores
+the rest, and this board updates itself. Checks are 70% of the score; any failed check caps the
+total at 69%, so a fluent wrong answer never outranks a correct one.
+
+<p align="center">
+  <a href="https://github.com/shraiykhaddar/eval-arena/issues/new?template=submit.yml">
+    <img src="https://shraiykhaddar.github.io/eval-arena/leaderboard.svg" alt="eval-arena leaderboard" width="760">
+  </a>
+</p>
+
 ### Range
 
 | | |
