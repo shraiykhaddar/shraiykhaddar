@@ -41,9 +41,16 @@ class Benchmark:
 
 > Most benchmarks return `True` without checking. That's the job.
 
-### Stack
+### Range
 
-`Python` `PyTorch` `verl` `OpenRLHF` `SkyRL` `vLLM` `LiteLLM` `SWE-bench` `Docker` `Modal` `Slurm`
+| | |
+|---|---|
+| **AI / ML** | LLM post-training · RLHF · RLVR · GRPO · evals · PyTorch · transformers · CNNs |
+| **LLM infra** | verl · OpenRLHF · SkyRL · vLLM · LiteLLM · SWE-bench |
+| **Backend** | Python · Java Spring Boot · REST · MySQL · Pydantic |
+| **Frontend** | React · JavaScript · HTML/CSS |
+| **Infra** | Docker · GitHub Actions · AWS · Modal · Slurm · Linux |
+| **Embedded** | C++ · Arduino |
 
 ### Elsewhere
 
