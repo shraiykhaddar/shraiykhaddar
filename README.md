@@ -1,36 +1,52 @@
-# Shraiy Khaddar
+<h1 align="center">Shraiy Khaddar</h1>
 
-**AI Research Engineer at Ethara.AI** — I work on how frontier language models get measured.
+<p align="center">
+  <b>AI Research Engineer @ <a href="https://github.com/Ethara-Ai">Ethara.AI</a></b><br>
+  I build the environments frontier models are graded in — and the controls that stop the grades from lying.
+</p>
 
-Most model claims rest on benchmarks, and most benchmarks are quietly broken: answers leak
-through git history, test oracles accept wrong solutions, specifications drift between tasks,
-and training data contaminates the eval set. I build the environments and the controls that
-stop that happening.
+<p align="center">
+  <img src="https://img.shields.io/badge/RL_environments-1f5f8b?style=flat-square" />
+  <img src="https://img.shields.io/badge/verifiable_rewards-1f5f8b?style=flat-square" />
+  <img src="https://img.shields.io/badge/LLM--as--judge-1f5f8b?style=flat-square" />
+  <img src="https://img.shields.io/badge/contamination_audit-1f5f8b?style=flat-square" />
+</p>
 
-### What I work on
+```mermaid
+flowchart LR
+  T["task spec"] --> E["RL environment"]
+  E --> A["agent · sandboxed container"]
+  A --> V{"verifier"}
+  V -->|"tests pass"| R1["terminal reward"]
+  V -->|"test delta"| R2["shaped reward"]
+  V -->|"weighted rubric"| R3["judge score"]
+  R1 --> S(("composite<br/>reward"))
+  R2 --> S
+  R3 --> S
+  S --> G["leakage · oracle · n-gram audit"]
+  G -->|"fails audit"| T
+  G -->|"clean"| L["trusted score"]
+```
 
-- **Agentic RL environments** for long-horizon software-engineering tasks, with composite
-  verifiable rewards — terminal outcomes, test-delta shaping, model-judge signals.
-- **Evaluation harnesses** that drive agents inside sandboxed containers across multiple model
-  providers, covering multimodal inputs and multi-step artifact generation.
-- **Scoring engines** pairing deterministic probes (file, shell, regex) with LLM-as-judge
-  grading — pass@k aggregation, difficulty calibration, per-run token and cost accounting.
-- **Benchmark integrity**: leakage defence, oracle validation, n-gram contamination auditing.
+```python
+class Benchmark:
+    def is_trustworthy(self) -> bool:
+        return not any([
+            self.answers_leak_through_git_history(),
+            self.oracles_accept_wrong_solutions(),
+            self.specs_drift_between_tasks(),
+            self.train_set_contaminates_eval(),
+        ])
+```
+
+> Most benchmarks return `True` without checking. That's the job.
 
 ### Stack
 
-`Python` · `PyTorch` · `verl` · `OpenRLHF` · `SkyRL` · `vLLM` · `LiteLLM` · `SWE-bench` ·
-`Docker` · `Modal` · `Slurm` · `AWS`
-
-### A note on these repositories
-
-My current work is at Ethara.AI and is not public. The repositories here are from my
-university years — classical ML and deep-learning coursework — and they are not
-representative of what I do now. Open work in evaluation and RL environments is in progress
-and will appear here as it's published.
+`Python` `PyTorch` `verl` `OpenRLHF` `SkyRL` `vLLM` `LiteLLM` `SWE-bench` `Docker` `Modal` `Slurm`
 
 ### Elsewhere
 
-- Hugging Face — [@shraiykhaddar](https://huggingface.co/shraiykhaddar)
-- LinkedIn — [in/shraiykhaddar](https://www.linkedin.com/in/shraiykhaddar/)
-- Email — shraiykhaddar23@gmail.com
+[Portfolio](https://shraiykhaddar.github.io/shraiykhaddar/) · [Hugging Face](https://huggingface.co/shraiykhaddar) · [LinkedIn](https://www.linkedin.com/in/shraiykhaddar/) · `shraiykhaddar23@gmail.com`
+
+<sub>Repos here are university coursework. Current work is at Ethara.AI and not public.</sub>
