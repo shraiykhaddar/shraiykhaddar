@@ -1,7 +1,7 @@
 <h1 align="center">Shraiy Khaddar</h1>
 
 <p align="center">
-  <b>AI Research Engineer &amp; Software Engineer</b><br>
+  <b>AI Research Engineer</b><br>
   I build machine learning systems and the engineering around them — from model work
   to the pipelines, services and tooling that keep it reliable in production.
 </p>
@@ -17,13 +17,13 @@
 
 ### What I work on
 
-Applied machine learning and the systems that surround it: training and fine-tuning,
-data pipelines, automated testing for non-deterministic systems, containerised
-infrastructure, and the backend and frontend work that turns a model into something
-people can actually use.
+Applied machine learning — training and fine-tuning, data pipelines, experiment design,
+and automated testing for systems whose output isn't deterministic.
 
-I care most about the unglamorous half — reproducibility, test coverage, and knowing
-whether a result is real before anyone acts on it.
+Research only counts once it runs reliably, so I also do the engineering that gets it
+there: services, containerised infrastructure and the interfaces on top. I care most
+about the unglamorous half — reproducibility, test coverage, and knowing whether a
+result is real before anyone acts on it.
 
 ---
 
