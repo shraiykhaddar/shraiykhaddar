@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Shraiy Khaddar — AI Research Engineer &amp; Software Engineer</title>
-<meta name="description" content="AI Research Engineer and Software Engineer. Machine learning systems, evaluation tooling, and the infrastructure around them." />
-<meta property="og:title" content="Shraiy Khaddar — AI Research Engineer &amp; Software Engineer" />
+<title>Shraiy Khaddar — AI Research Engineer</title>
+<meta name="description" content="AI Research Engineer. Machine learning systems, evaluation tooling, and the infrastructure around them." />
+<meta property="og:title" content="Shraiy Khaddar — AI Research Engineer" />
 <meta property="og:description" content="Machine learning systems, evaluation tooling, and the infrastructure around them." />
 <meta property="og:image" content="https://shraiykhaddar.github.io/shraiykhaddar/avatar.jpg" />
 <meta name="twitter:card" content="summary" />
@@ -62,8 +62,10 @@
     border:1px solid var(--line);
   }
   h1{font-size:clamp(28px,5vw,40px);line-height:1.1;letter-spacing:-1px;}
-  .role{color:var(--acc);font-weight:600;margin-top:6px;font-size:16px;min-height:24px;}
-  .caret{display:inline-block;width:9px;background:var(--acc);margin-left:2px;animation:bl 1s steps(1) infinite;}
+  .role{color:var(--acc);font-weight:600;margin-top:6px;font-size:16px;}
+  .builds{color:var(--mut);font-size:14px;margin-top:3px;min-height:22px;}
+  .builds::before{content:"builds ";color:var(--dim);}
+  .caret{display:inline-block;width:8px;height:13px;background:var(--acc);margin-left:2px;animation:bl 1s steps(1) infinite;vertical-align:-1px;}
   @keyframes bl{50%{opacity:0}}
   .loc{color:var(--dim);font-size:14px;margin-top:4px;}
   .lede{margin-top:30px;font-size:18px;color:var(--mut);max-width:64ch;}
@@ -188,7 +190,8 @@
       <img class="avatar" src="avatar.jpg" alt="Shraiy Khaddar" />
       <div>
         <h1>Shraiy Khaddar</h1>
-        <div class="role"><span id="typed"></span><span class="caret">&nbsp;</span></div>
+        <div class="role">AI Research Engineer</div>
+        <div class="builds"><span class="mono" id="typed"></span><span class="caret">&nbsp;</span></div>
         <div class="loc">Gurugram, India</div>
       </div>
     </div>
@@ -386,7 +389,13 @@ $("#theme").addEventListener("click", () => {
 });
 
 // typed role
-const ROLES = ["AI Research Engineer", "Software Engineer", "ML Systems & Infrastructure"];
+const ROLES = [
+  "training & evaluation pipelines",
+  "automated testing for ML systems",
+  "containerised infrastructure",
+  "backend services & APIs",
+  "frontends that expose the model",
+];
 const typed = $("#typed");
 let ri = 0, ci = 0, deleting = false;
 (function tick(){
